@@ -322,3 +322,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0}
   .js .reveal{opacity:1;transform:none}
   .display .mask>span{transform:none}
 }
+
+.dbar{position:fixed;top:0;left:0;right:0;height:26px;display:flex;align-items:center;justify-content:center;z-index:80;font-size:.78rem;line-height:1;letter-spacing:0;font-family:inherit;font-weight:400;background:var(--paper,var(--white,#F4F4F0));color:var(--muted,var(--grey,#57534B));border-bottom:1px solid var(--line,var(--rule,rgba(0,0,0,.10)))}
+body{padding-top:26px}
+.mast,.bar,.topbar,.hd,.prog,.progress{top:26px}
+@media (max-width:600px){.dbar{font-size:.7rem}}
