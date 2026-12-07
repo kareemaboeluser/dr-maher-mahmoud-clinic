@@ -44,7 +44,7 @@
   function runCount(el) {
     var to = parseInt(el.getAttribute('data-to'), 10) || 0;
     if (reduce) { el.textContent = String(to); return; }
-    var start = performance.now(), dur = 1500;
+    var start = performance.now(), dur = 600;
     function step(now) {
       var t = Math.min((now - start) / dur, 1);
       var eased = 1 - Math.pow(1 - t, 3);
@@ -140,19 +140,6 @@
       });
     });
 
-    var media = $('.hero__media img');
-    if (media) {
-      var pRaf = false;
-      window.addEventListener('scroll', function () {
-        if (pRaf) return;
-        pRaf = true;
-        requestAnimationFrame(function () {
-          var y = Math.min(window.scrollY, 900) * 0.045;
-          media.style.transform = 'translate3d(0,' + y.toFixed(1) + 'px,0) scale(1.02)';
-          pRaf = false;
-        });
-      }, { passive: true });
-    }
   }
 
   /* ---------- anchor offset ---------- */
