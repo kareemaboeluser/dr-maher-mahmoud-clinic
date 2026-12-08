@@ -338,3 +338,6 @@ h3{letter-spacing:normal!important}
 h1,h2,h3,h4,.brand__name,.idx__t,.op__h,.stage__t,.hero__h span,.mask span{letter-spacing:normal!important}
 .row__title,.row__t{letter-spacing:normal!important}
 dd,dt,.row__n{letter-spacing:normal!important}
+
+/* arabic tracking: elements measured live with non-zero tracking */
+.mono.label{letter-spacing:normal!important}
