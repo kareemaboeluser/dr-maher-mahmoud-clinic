@@ -330,3 +330,5 @@ body{padding-top:26px}
 
 /* qa-mono */
 .mono.label{font-family:"IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif!important}
+/* qa-typo: Arabic labels never take letter-spacing */
+.ticker span{letter-spacing:normal!important}
